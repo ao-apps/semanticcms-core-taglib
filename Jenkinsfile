@@ -131,7 +131,7 @@ pipeline {
   }
   triggers {
     upstream(
-      threshold: hudson.model.Result.SUCCESS,
+      threshold: hudson.model.Result.UNSTABLE,
       upstreamProjects: "${prunedUpstreamProjects.join(', ')}"
     )
     cron(cron)
